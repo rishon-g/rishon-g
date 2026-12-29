@@ -16,7 +16,7 @@
 </picture>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="School: Simon Fraser University. Major: Computer Science + Business (joint), class of 2028. 3.89 CGPA, Dean's and President's Honour Roll. Focus: backend, distributed systems, cloud infrastructure. Latest project: MatchMesh, fault-tolerant C++20 matchmaking. Open to Software Engineering Co-op for Spring 2027. Offline: strength training, the markets, sports" />
+  <img src="assets/about.svg" width="100%" alt="School: Simon Fraser University. Major: Computer Science + Business (joint), class of 2028. 3.93 CGPA, Dean's and President's Honour Roll. Focus: backend, distributed systems, cloud infrastructure. Latest project: MatchMesh, fault-tolerant C++20 matchmaking. Open to Software Engineering Co-op for Spring 2027. Offline: strength training, the markets, sports" />
 </p>
 
 <br />
