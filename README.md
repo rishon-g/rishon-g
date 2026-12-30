@@ -31,16 +31,20 @@
   <a href="https://github.com/rishon-g/flashcart"><img src="assets/project-flashcart.svg" width="49%" alt="FlashCart: serverless flash-sale checkout on AWS. ~6.9k requests/s, 194 ms p95, zero oversold units. Go, Lambda, DynamoDB, SQS, CDK, React." /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/rishon-g/fold"><img src="assets/project-fold.svg" width="49%" alt="FOLD: origami puzzle game where you fold a sheet of paper until it matches the target shape. 130 levels, a daily puzzle, and a solver that checks every level. JavaScript, Canvas, Redis, Capacitor." /></a>
   <a href="https://github.com/StormHacks-BlackBay/trustline"><img src="assets/project-trustline.svg" width="49%" alt="TrustLine (StormHacks): live, in-language scam-call warnings for newcomers to Canada. TypeScript, React, Twilio, ElevenLabs, Gemini." /></a>
-  <a href="https://github.com/rishon-g/graphite-gambit"><img src="assets/project-graphite-gambit.svg" width="49%" alt="Graphite Gambit: 2D top-down game with A* pathfinding and a custom collision engine, 71% branch coverage. Java, libGDX, JUnit 5, Mockito, JaCoCo." /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/rishon-g/graphite-gambit"><img src="assets/project-graphite-gambit.svg" width="49%" alt="Graphite Gambit: 2D top-down game with A* pathfinding and a custom collision engine, 71% branch coverage. Java, libGDX, JUnit 5, Mockito, JaCoCo." /></a>
   <a href="https://github.com/rishon-g/rubiks-cube-solver"><img src="assets/project-rubiks-cube-solver.svg" width="49%" alt="Rubik's Cube Solver: Kociemba-style two-phase IDA* solver with compact pruning tables. Java, Maven." /></a>
+</p>
+<p align="center">
   <a href="https://github.com/rishon-g/fallhacks-tindog"><img src="assets/project-tindog.svg" width="49%" alt="Tindog (FallHacks 2025): dog-profile matching app built in 12 hours by a 3-person team. Python, Flask, SQLite, Jinja." /></a>
 </p>
 
 <p align="center">
-  <sub>▶ <a href="https://rishon-g.github.io/matchmesh/"><b>Try the MatchMesh live demo</b></a>: crash servers in your browser and watch them fail over.</sub>
+  <sub>▶ <a href="https://rishon-g.github.io/matchmesh/"><b>Try the MatchMesh live demo</b></a>: crash servers in your browser and watch them fail over.<br />
+  ▶ <a href="https://foldwise-silk.vercel.app"><b>Play FOLD</b></a>: it works on a phone or a computer.</sub>
 </p>
 
 <br />

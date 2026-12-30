@@ -245,6 +245,13 @@ PROJECTS = [
         "stack": "Go · Lambda · DynamoDB · SQS · CDK · React",
     },
     {
+        "slug": "fold", "name": "FOLD", "tag": "live demo", "color": AMBER,
+        "lines": ["Origami puzzle game: fold a sheet of paper until",
+                  "it matches the target shape."],
+        "chips": ["130 levels", "daily puzzle", "solver-checked"],
+        "stack": "JavaScript · Canvas · Redis · Capacitor",
+    },
+    {
         "slug": "trustline", "name": "TrustLine", "tag": "StormHacks", "color": PINK,
         "lines": ["Live, in-language scam-call warnings for",
                   "newcomers to Canada: just dial it into the call."],
