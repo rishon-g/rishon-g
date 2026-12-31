@@ -359,10 +359,11 @@ SECTIONS = [
     ("about", "about", CYAN),
     ("projects", "featured projects", AMBER),
     ("stack", "tech stack", VIOLET),
+    ("activity", "activity", GREEN),
     ("contact", "let's connect", PINK),
 ]
 # Darker accents keep the "//" readable on GitHub's white background.
-LIGHT_ACCENT = {CYAN: "#0F766E", AMBER: "#B45309", VIOLET: "#6D28D9", PINK: "#BE185D"}
+LIGHT_ACCENT = {CYAN: "#0F766E", AMBER: "#B45309", VIOLET: "#6D28D9", PINK: "#BE185D", GREEN: "#15803D"}
 
 
 def main() -> None:

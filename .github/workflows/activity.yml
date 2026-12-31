@@ -1,0 +1,44 @@
+name: Draw activity graph
+
+# redraws the snake graph every day from the latest contributions.
+# the svg goes on its own "output" branch so main doesn't fill up with daily commits.
+on:
+  schedule:
+    - cron: "20 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/activity.py
+      - assets/build.py
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: draw-activity
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the graph
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          python3 assets/activity.py "$GITHUB_REPOSITORY_OWNER" out/activity.svg
+
+      - name: Put it on the output branch
+        run: |
+          cd out
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add activity.svg
+          git commit -q -m "chore(activity): redraw the graph"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" output

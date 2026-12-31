@@ -61,6 +61,17 @@
 <br />
 
 <picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-activity-light.svg" />
+  <img src="assets/section-activity.svg" width="100%" alt="Activity" />
+</picture>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rishon-g/rishon-g/output/activity.svg" width="100%" alt="Contribution graph for the last year, with a snake that eats the squares. Redrawn every day by GitHub Actions." />
+</p>
+
+<br />
+
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/section-contact-light.svg" />
   <img src="assets/section-contact.svg" width="100%" alt="Let's connect" />
 </picture>
